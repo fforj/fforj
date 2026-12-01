@@ -1,3 +1,5 @@
 [tools]
-# Exact: apm refuses an apm.lock.yaml written by any newer version, patches included.
-apm = "0.39.1"
+# Exact: apm 0.37.0 to 0.39.1 refuse an apm.lock.yaml that 0.39.2 rewrites, so every
+# contributor must run the same version. From 0.39.2 a newer lockfile in a supported
+# format only warns, but an older apm still refuses it.
+apm = "0.39.2"
