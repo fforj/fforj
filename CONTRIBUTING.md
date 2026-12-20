@@ -43,7 +43,7 @@ The project includes configurations to streamline development, including `mise.t
 
 ```sh
 brew install mise                       # Install the runtime version manager
-apm install --update && apm compile     # Setup AI harness targets defined in apm.yml
+apm install && apm compile              # Setup AI harness targets defined in apm.yml
 ```
 
 The Agent Package Manager (APM) integration ensures contributors get project-specific context injected directly into their preferred AI assistant and LLM.
